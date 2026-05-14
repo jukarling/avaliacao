@@ -1,0 +1,39 @@
+[
+{
+     "nome":"juliana karling",
+     "idade":17,   
+     "cidade":"foz do iguaçu",
+     "data de nascimento":"29/09/2008",
+     "cpf":"120.780.829-61",
+     "cidade natal":"sao paulo"
+
+},
+
+{
+        "nome":"ryan boyzinho",
+     "idade":15,   
+     "cidade":"cracolandia",
+     "data de nascimento":"10/05/1500",
+     "cpt":"nao existe",
+     "cidade natal":"esgoto"
+},
+
+{
+        "nome":"belac",
+     "idade":10,   
+     "cidade":"vila da folha",
+     "data de nascimento":"11/01/1917",
+     "cpt":"298.874.374-87",
+     "cidade natal":"Chernobil"
+},
+
+{
+        "nome":"Seila1",
+     "idade":1,   
+     "cidade":"seila",
+     "data de nascimento":"seila",
+     "cpt":"seila",
+     "cidade natal":"seila"
+}
+
+]
