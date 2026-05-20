@@ -1,9 +1,5 @@
-function cafe() {
-    document.getElementById('destino').innerHTML = "<p>Dados prontos! Clique em 'Buscar Informações'.</p>";
-}
-
-
 function buscar_adm() {
+
     fetch('dados.json')
         .then(response => response.json())
         .then(dados => {
@@ -13,12 +9,15 @@ function buscar_adm() {
             dados.forEach(item => {
                 const tr = document.createElement('tr');
                 tr.innerHTML = `
-                    <td>${item.nome}</td>
-                    <td>${item.idade}</td>
+                    <td>${item.Nome}</td>
+                    <td>${item.Idade}</td>
                     <td>${item.Cidade}</td>
                     <td>${item.DatadeNascimento}</td>
-                    <td>${item.cpf}</td>
-                    <td>${item.cidadenatal}</td>
+                    <td>${item.Cpf}</td>
+                    <td>${item.Cidadenatal}</td>
+                    <td>
+        <button onclick="editar(this)">Editar</button>
+        </td>            
                 `;
                 tbody.appendChild(tr);
             });
@@ -28,6 +27,17 @@ function buscar_adm() {
         });
 }
 
-function botaun(){
-    alert("Erro");
+function editar(botao)  {
+
+    const colunas = linha.querySelectorAll('td');
+    const novoNome = prompt ("Novo nome:", colunas[0].innerText);
+    const novaIdade = prompt("Nova Idade:", colunas[1].innerText);
+
+    if (novoNome !== null) {
+        colunas[0].innerText = novoNome;
+    }
+
+    if (novaIdade !== null) {
+        colunas[1].innerText = novaIdade;
+    }
 }

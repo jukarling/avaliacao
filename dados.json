@@ -12,7 +12,7 @@
 {
         "nome":"ryan boyzinho",
      "idade":15,   
-     "cidade":"cracolandia",
+     "cidade":"foz do iguaçu",
      "data de nascimento":"10/05/1500",
      "cpt":"nao existe",
      "cidade natal":"esgoto"
@@ -28,11 +28,11 @@
 },
 
 {
-        "nome":"Seila1",
-     "idade":1,   
-     "cidade":"seila",
-     "data de nascimento":"seila",
-     "cpt":"seila",
+        "nome":"Geovanna",
+     "idade":15,   
+     "cidade":"foz do iguaçu",
+     "data de nascimento":"11/08/2010",
+     "cpf":"120.873.429-67",
      "cidade natal":"seila"
 }
 
